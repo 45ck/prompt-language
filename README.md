@@ -153,6 +153,10 @@ Full CLI documentation: [docs/reference/cli-reference.md](docs/reference/cli-ref
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=prompt-language), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
